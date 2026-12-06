@@ -9,7 +9,7 @@ Ward-Beck Systems sub-assembly SA14-301. A circuit-board assembly used inside mo
 
 ## Boards
 
-- `14-301 - SA14-301`
+- [14-301 - SA14-301](https://wardbecksystems.github.io/WBSps.ca/Engineering/PCB/14-301%20-%20SA14-301/)
 
 ## Variants
 
